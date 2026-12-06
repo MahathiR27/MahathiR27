@@ -81,12 +81,12 @@ Final-year Computer Science student focused on blockchain and system security. M
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=MahathiR27&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&card_width=440&line_height=33" alt="GitHub stats" width="440">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=MahathiR27&theme=tokyonight&hide_border=true&hide=jupyter%20notebook,html,css&langs_count=4&card_width=440" alt="Top languages" width="440">
+  <img src="https://github-stats-extended.vercel.app/api?username=MahathiR27&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&card_width=440&line_height=33" alt="GitHub stats" width="49%">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=MahathiR27&theme=tokyonight&hide_border=true&hide=jupyter%20notebook,html,css&langs_count=4&card_width=440" alt="Top languages" width="49%">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=MahathiR27&theme=tokyonight&hide_border=true&card_width=884&card_height=195" alt="Contribution streak" width="884">
+  <img src="https://streak-stats.demolab.com/?user=MahathiR27&theme=tokyonight&hide_border=true&card_width=884&card_height=195" alt="Contribution streak" width="99%">
 </p>
 
 ## 🎓 Training and coursework
